@@ -37,9 +37,9 @@
     </div>
     </nav>
 
-  <div>
-    <h2>Équipements</h2>
-    <table>
+  <main class="container my-4">
+    <h2 class="mb-3">Équipements</h2>
+    <table class="table table-striped table-hover align-middle">
       <thead>
         <tr>
           <th>Référence</th><th>Désignation</th><th>État</th><th>Action</th>
@@ -47,24 +47,29 @@
       </thead>
       <tbody>
         <tr>
-          <td>VP-001</td><td>Vidéoprojecteur</td><td>Disponible</td>
-          <td><a href="#VideoprojecteurDetail.html">Voir</a></td>
+          <td>VP-001</td>
+          <td>Vidéoprojecteur</td>
+          <td><span class="badge text-bg-success">Disponible</span></td>
+          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
         </tr>
         <tr>
-          <td>VP-001</td><td>Tube a essai</td><td>Prete</td>
-          <td><a href="#TubeaessaiDetail.html">Voir</a></td>
+          <td>VP-001</td>
+          <td>Tube a essai</td>
+          <td><span class="badge text-bg-warning">Prete</span></td>
+          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
         </tr>
         <tr>
-          <td>VP-001</td><td>Incubateur</td><td>En panne</td>
-          <td><a href="#IncubateurDetail.html">Voir</a></td>
+          <td>VP-001</td>
+          <td>Incubateur</td>
+          <td><span class="badge text-bg-danger">En panne</span></td>
+          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
         </tr>
       </tbody>
     </table>
- </div>
-
-  <div>
-    <p>© 2026 ITUniversity</p>
-  </div>
+ </main>
+ <footer class="container mt-5 py-3 text-center text-secondary border-top">
+        <p class="mb-0">© 2026 ITUniversity</p>
+</footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
